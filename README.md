@@ -13,6 +13,8 @@ estimator with a calibrated range and comparable listings, and downloadable Exce
 > market. To analyse the real market, import a dataset you have the right to use: your own data, an open-licence
 > dataset, or a file a provider gave you. Every import records its source and licence.
 
+**Live demo:** https://elkhoms-egypt-real-estate.streamlit.app
+
 ![Overview](docs/screenshots/01_overview.png)
 
 ## Features
