@@ -1,0 +1,20 @@
+[project]
+name = "estateiq"
+version = "1.0.0"
+description = "Egypt real estate intelligence: listing import and cleaning, price per m², area comparisons, rental yield, trends, maps, price prediction with calibrated ranges."
+requires-python = ">=3.11"
+readme = "README.md"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+filterwarnings = ["ignore::FutureWarning", "ignore::DeprecationWarning", "ignore::UserWarning"]
+
+[tool.ruff]
+line-length = 140
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501", "B008"]
